@@ -6,7 +6,7 @@ Explore our directory and stay current on what's actually working in production:
 
 ---
 
-Connect with us: 💼 **[LinkedIn](https://www.linkedin.com/company/ai-for-enterprises)** | 📬 **[Blog](https://www.ai-for-enterprises.net/blog)** | 🌐 **[Directory](https://www.ai-for-enterprises.net/tools)**
+Connect with us: 💼 **[LinkedIn](https://www.linkedin.com/company/ai-for-enterprises-net)** | 📬 **[Blog](https://www.ai-for-enterprises.net/blog)** | 🌐 **[Directory](https://www.ai-for-enterprises.net/tools)**
 
 ---
 
